@@ -1,0 +1,263 @@
+{
+  "oakville transit added electric buses to reduce emissions.": {
+    "claim": "Oakville Transit added electric buses to reduce emissions.",
+    "verdict": "Supported by Evidence",
+    "confidence": 82.3,
+    "scores": {
+      "supported by factual evidence": 82.3,
+      "contradicted by factual evidence": 12.9,
+      "vague greenwashing marketing": 4.8
+    },
+    "sources": [
+      {
+        "title": "Electric buses - oakvilletransit.ca",
+        "url": "https://www.oakvilletransit.ca/riding-with-us/electric-buses/",
+        "snippet": "Continuing our efforts to drive towards a cleaner and more sustainable future, Oakville Transit’s transition to an electric bus fleet is underway! Environmental sustainability is a key strategic prior"
+      },
+      {
+        "title": "Oakville's bus fleet: half electric by 2026, then what?",
+        "url": "https://oakvilleiq.ca/news/oakville-transit-fleet-electrification-half/",
+        "snippet": "Oct 3, 2026 · Oakville Transit introduced its first 15 smaller-capacity electric buses in 2023. On January 31, 2025, the Town announced 15 more — large-capacity Nova LFSE+ 40-foot buses — entering ser"
+      },
+      {
+        "title": "Electric buses coming to Oakville TransitOakville Transit expands electric bus fleet15 new electric buses hitting the streets soon with Oakville ...Oakville’s purchase of more than 70 electric buses latest ...Oakville Transit unveils first electric buses for specialized ...",
+        "url": "https://www.oakvillenews.org/local-business/electric-buses-coming-to-oakville-transit-8481127",
+        "snippet": "Jul 30, 2020 · As well as eliminating emissions, electric buses travel more quietly, have reduced maintenance costs and would save the town about $120,000 per bus over a 14-year life span, the report "
+      }
+    ]
+  },
+  "protected bike lanes always destroy local businesses.": {
+    "claim": "Protected bike lanes always destroy local businesses.",
+    "verdict": "Contradicted / Misleading",
+    "confidence": 95.1,
+    "scores": {
+      "supported by factual evidence": 0.1,
+      "contradicted by factual evidence": 95.1,
+      "vague greenwashing marketing": 4.8
+    },
+    "sources": [
+      {
+        "title": "PROTECTED BIKE LANES MEAN BUSINESS",
+        "url": "https://bikeleague.org/wp-content/uploads/2023/03/protectedbikelanesmeanbusiness.pdf",
+        "snippet": "To show how these trends work, this report compiles the latest hard data and showcases interviews with 15 businesspeople in five U.S. cities where protected bike lane networks are expanding quickly: A"
+      }
+    ]
+  },
+  "united nations unveils a new green protocol, “save our planet together” to reverse climate change forever, carbon-negative the planet and bring and end to pollution permanently.": {
+    "claim": "United Nations unveils a new green protocol, “save our planet together” to reverse climate change forever, carbon-negative the planet and bring and end to pollution permanently.",
+    "verdict": "Greenwashing / Exaggerated",
+    "confidence": 45.9,
+    "scores": {
+      "supported by factual evidence": 1.4,
+      "contradicted by factual evidence": 52.6,
+      "vague greenwashing marketing": 45.9
+    },
+    "sources": [
+      {
+        "title": "Climate Summit 2026 | United Nations - الأمم المتحدة",
+        "url": "https://www.un.org/en/climatechange/climate-summit-2026",
+        "snippet": "Sep 9, 2026 · Ahead of the Summit, the Secretary-General announced new initiatives to accelerate progress on clean energy, critical minerals and early warning systems."
+      }
+    ]
+  },
+  "zyxqwp quantum solar bricks end all carbon emissions tomorrow.": {
+    "claim": "Zyxqwp quantum solar bricks end all carbon emissions tomorrow.",
+    "verdict": "Needs More Evidence",
+    "confidence": 0.0,
+    "scores": {
+      "supported by factual evidence": 0.0,
+      "contradicted by factual evidence": 0.0,
+      "vague greenwashing marketing": 0.0
+    },
+    "sources": []
+  },
+  "protected bike lanes can improve safety without hurting neighborhood retail": {
+    "claim": "Protected bike lanes can improve safety without hurting neighborhood retail",
+    "verdict": "Contradicted / Misleading",
+    "confidence": 94.1,
+    "scores": {
+      "supported by factual evidence": 1.2,
+      "contradicted by factual evidence": 94.1,
+      "vague greenwashing marketing": 4.8
+    },
+    "sources": [
+      {
+        "title": "Protected Bike Lanes: Safety Benefits, Design Challenges, and ...",
+        "url": "https://govfacts.org/housing-infrastructure/transportation/biking-pedestrian-infrastructure/protected-bike-lanes-safety-benefits-design-challenges-and-real-world-results/",
+        "snippet": "Sep 26, 2025 · The Danger of Two-Way Street-Level Lanes: A study by the Insurance Institute for Highway Safety found that two-way protected bike lanes located at street level had a significantly highe"
+      },
+      {
+        "title": "Protected Bike Lanes - NACTO",
+        "url": "https://nacto.org/publication/urban-bikeway-design-guide/designing-bikeways-for-all-ages-and-abilities/protected-bike-lanes/",
+        "snippet": "Protected bike lanes are separated from general-purpose travel lanes with both a buffer and a vertical element, such as a median, curb, or flexible delineators. Converting an existing constrained bike"
+      },
+      {
+        "title": "Safety evaluation of protected bike Lane treatments at ...",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0001457525002180",
+        "snippet": "Sep 1, 2025 · Protected bike Lanes, also known as separated bicycle lanes, are becoming increasingly common. These lanes are widely recognized for their positive safety impacts."
+      }
+    ]
+  },
+  "bike lanes are safe": {
+    "claim": "bike lanes are safe",
+    "verdict": "Supported by Evidence",
+    "confidence": 89.4,
+    "scores": {
+      "supported by factual evidence": 89.4,
+      "contradicted by factual evidence": 5.8,
+      "vague greenwashing marketing": 4.8
+    },
+    "sources": [
+      {
+        "title": "Protected Bike Lanes: Safety Benefits, Design Challenges, and ...",
+        "url": "https://govfacts.org/housing-infrastructure/transportation/biking-pedestrian-infrastructure/protected-bike-lanes-safety-benefits-design-challenges-and-real-world-results/",
+        "snippet": "Sep 26, 2025 · A simple painted bike lane on a busy street may not make most people feel safe enough to cycle. Protected bike lanes can address a major barrier to wider cycling adoption: concern about"
+      },
+      {
+        "title": "Proven Safety Countermeasures: Bicycle Lanes",
+        "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/Bicycle+Lanes_508.pdf",
+        "snippet": "Many people are not comfortable riding a bicycle because of their fear that this type of crash may occur. To make bicycling safer and more comfortable for most types of bicyclists, State and local age"
+      },
+      {
+        "title": "Protected Bike Lanes - NACTO",
+        "url": "https://nacto.org/publication/urban-bikeway-design-guide/designing-bikeways-for-all-ages-and-abilities/protected-bike-lanes/",
+        "snippet": "They are proven tools for safer streets and are essential to every city’s bike network. Protected bike lanes are separated from general-purpose travel lanes with both a buffer and a vertical element, "
+      }
+    ]
+  },
+  "oakville provides carpooling": {
+    "claim": "Oakville provides carpooling",
+    "verdict": "Supported by Evidence",
+    "confidence": 94.7,
+    "scores": {
+      "supported by factual evidence": 94.7,
+      "contradicted by factual evidence": 0.5,
+      "vague greenwashing marketing": 4.8
+    },
+    "sources": [
+      {
+        "title": "Carpool Oakville (ON) RideshareCarpools and ride share in OakvilleOakville Carpool Oakville (ON) RideshareCarpools and ride share in OakvilleCommunity, Rideshare - Oakville, Toronto, Ontario - OhMySmart Commute - OakvilleCarpooling and Ridesharing Services in Oakville,ON",
+        "url": "https://www.carpoolworld.com/carpool.html?to=OAKVILLE&CA&lat=43.4207214&lon=-79.7063131",
+        "snippet": "Carpool Oakville (ON) Rideshare. FREE, find a carpool to work, school or any trip. Build a private website for co-workers, parents or students! 1 day ago · 20 rides shared in Oakville, Ontario. Find a"
+      },
+      {
+        "title": "Carpools and ride share in Oakville",
+        "url": "https://www.shareyourride.net/carpool/Canada/ON/Oakville",
+        "snippet": "1 day ago · 20 rides shared in Oakville, Ontario. Find a rideshare or carpool, or post your free seat and split fuel costs – no fees, no bookings."
+      },
+      {
+        "title": "Oakville Carpool Oakville (ON) Rideshare",
+        "url": "https://www.carpoolworld.com/carpool_.html?ev=Oakville&to=Oakville&lat=43.4675170&lon=-79.6876659",
+        "snippet": "Oakville Carpool Oakville (ON) Rideshare. FREE, find a carpool to work, school or any trip. Build a private website for co-workers, parents or students!"
+      }
+    ]
+  },
+  "electric cars emit pollutin": {
+    "claim": "electric cars emit pollutin",
+    "verdict": "Supported by Evidence",
+    "confidence": 85.9,
+    "scores": {
+      "supported by factual evidence": 85.9,
+      "contradicted by factual evidence": 9.4,
+      "vague greenwashing marketing": 4.8
+    },
+    "sources": [
+      {
+        "title": "Electric vehicle pollution: comparisons and impacts | Enel Group",
+        "url": "https://www.enel.com/learning-hub/electric-mobility/electric-car-pollution",
+        "snippet": "Discover the real environmental impact of EVs by analyzing production, batteries, emissions, energy sources and comparison with fossil fuel-powered cars."
+      },
+      {
+        "title": "How Much Pollution Do Electric Cars Produce? - The Institute ...",
+        "url": "https://iere.org/how-much-pollution-do-electric-cars-produce/",
+        "snippet": "May 9, 2024 · Electric cars, often hailed as a solution to combat climate change, are not entirely pollution-free. While they produce zero tailpipe emissions, their overall environmental impact depend"
+      },
+      {
+        "title": "Emissions from Electric Vehicles - Alternative Fuels Data Center",
+        "url": "https://afdc.energy.gov/vehicles/electric-emissions",
+        "snippet": "Emissions from Electric Vehicles All-electric vehicles, plug-in hybrid electric vehicles (PHEVs), and hybrid electric vehicles (HEVs) typically produce lower tailpipe emissions than conventional vehic"
+      }
+    ]
+  },
+  "planes are bad for the environment": {
+    "claim": "Planes are bad for the environment",
+    "verdict": "Supported by Evidence",
+    "confidence": 65.4,
+    "scores": {
+      "supported by factual evidence": 65.4,
+      "contradicted by factual evidence": 29.9,
+      "vague greenwashing marketing": 4.8
+    },
+    "sources": [
+      {
+        "title": "Planes - Transport & Environment",
+        "url": "https://www.transportenvironment.org/topics/planes",
+        "snippet": "Aug 25, 2026 · With the right measures in place, disruptive planes, including electric, hybrid-electric and hydrogen-powered, could take off in Europe and make a dent in aviation emissions in the next"
+      },
+      {
+        "title": "How Do Airplanes Affect the Environment? - The Institute for ...",
+        "url": "https://iere.org/how-do-airplanes-affect-the-environment/",
+        "snippet": "Jun 3, 2025 · Airplanes significantly impact the environment through greenhouse gas emissions, contributing to climate change, and by releasing various pollutants that affect air quality."
+      },
+      {
+        "title": "How Bad Is Air Travel for the Environment? - Smithsonian MagazineWhat are the Environmental Impacts of Flying? - ESGHow Do Airplanes Affect The Environment? - ChatelaineShould we give up flying for the sake of the climate? - BBC",
+        "url": "https://www.smithsonianmag.com/travel/how-bad-is-air-travel-for-the-environment-51166834/",
+        "snippet": "Sep 26, 2012 · Drawing a single conclusion from this discussion isn’t easy, given the many variables, like a plane’s seating capacity, its fuel load, the flight distance and the number of passengers o"
+      }
+    ]
+  },
+  "planes are emit no green house gases": {
+    "claim": "Planes are emit no green house gases",
+    "verdict": "Contradicted / Misleading",
+    "confidence": 93.6,
+    "scores": {
+      "supported by factual evidence": 1.6,
+      "contradicted by factual evidence": 93.6,
+      "vague greenwashing marketing": 4.8
+    },
+    "sources": [
+      {
+        "title": "What Greenhouse Gases Do Planes Emit? - Green Packs",
+        "url": "https://greenpacks.org/what-greenhouse-gases-do-planes-emit/",
+        "snippet": "One of the primary concerns surrounding aviation is the emission of greenhouse gases (GHGs), which are the main contributors to climate change. When a plane is airborne, it burns vast amounts of fuel,"
+      },
+      {
+        "title": "Regulations for Greenhouse Gas Emissions from Aircraft",
+        "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/regulations-greenhouse-gas-emissions-aircraft",
+        "snippet": "Nov 13, 2026 · EPA Finalizes Greenhouse Gas Standards for Certain Classes of Aircraft. EPA finalizes greenhouse gas emission standards for airplanes used in commercial aviation and for large business "
+      },
+      {
+        "title": "How Do Airplanes Contribute To Global Warming? - Green Packs",
+        "url": "https://greenpacks.org/how-do-airplanes-contribute-to-global-warming/",
+        "snippet": "Airplanes emit greenhouse gases and other pollutants, which have far-reaching consequences. Carbon dioxide (CO2), nitrogen oxides (NOx), and water vapor are the primary offenders in terms of their war"
+      }
+    ]
+  },
+  "burlington has no trees": {
+    "claim": "Burlington has no trees",
+    "verdict": "Contradicted / Misleading",
+    "confidence": 95.0,
+    "scores": {
+      "supported by factual evidence": 0.2,
+      "contradicted by factual evidence": 95.0,
+      "vague greenwashing marketing": 4.8
+    },
+    "sources": [
+      {
+        "title": "Home | Deals | Burlington",
+        "url": "https://www.burlington.com/deals/home",
+        "snippet": "Products shown are intended to be representative of a specific category and may or may not be available at your local Burlington store. Advertised prices are subject to state and local taxes and fees."
+      },
+      {
+        "title": "Trees in Burlington",
+        "url": "https://burlingtonvt.gov/979/Trees-in-Burlington",
+        "snippet": "Burlington's urban forests are a mosaic of planted landscapes and native plants. They are a reflection of the city's health, well-being, and livability. The Department of Parks and Recreation maintain"
+      },
+      {
+        "title": "Top 20 Most Common Trees in Burlington - PictureThis",
+        "url": "https://www.picturethisai.com/region/tree/Canada-Ontario-Burlington.html",
+        "snippet": "Top 20 Most Common Trees in Burlington Burlington, Ontario, Canada boasts a thriving urban greenscape that harmoniously coexists with its urban development. The lush environmental backdrop of this cit"
+      }
+    ]
+  }
+}
