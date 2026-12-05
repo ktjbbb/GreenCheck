@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How It Works — GreenCheck</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar" aria-label="Primary navigation">
+        <div class="nav-inner">
+            <a href="{{ url_for('index') }}" class="nav-brand">
+                <span class="accented">Green</span><span class="accented_2">Check</span>
+            </a>
+            <div class="nav-links">
+                <a href="{{ url_for('index') }}" class="nav-link">Verifier</a>
+                <a href="{{ url_for('how_it_works') }}" class="nav-link active" aria-current="page">How It Works</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="header">
+            <h1><span class="accented">Green</span><span class="accented_2">Check</span> - How It Works</h1>
+            <p class="subtitle">A step-by-step look at how claims are searched, filtered, scored with a local NLI model,
+                and turned into verdicts.</p>
+        </header>
+
+        <section class="explain-grid">
+            <article class="explain-card">
+                <h2>1. Keywords</h2>
+                <p>GreenCheck scans the claim, and pulls key words and important nouns, while filtering out filler words
+                    like &quot;a&quot;, &quot;the&quot; or &quot;of&quot;.
+                    Results are cached in memory so repeated attempts of the same query load faster.</p>
+            </article>
+
+            <article class="explain-card">
+                <h2>2. Evidence</h2>
+                <p>It will pass these keywords into <span class="bolded">DDGS</span> first, searching the web based on
+                    these keywords. If unsuccessful, it falls back to the <span class="bolded">Wikipedia API</span>.
+                    Results are filtered against
+                    key words from the claim so unrelated topics do not appear.</p>
+            </article>
+
+            <article class="explain-card">
+                <h2>3. Local NLI Scoring</h2>
+                <p>An NLI (Natural Language Inference) Model classifies the logical relationship between two phrases. It
+                    will compare the claim
+                    against the evidence fetched int the previous step. Each piece is scored locally using <span
+                        class="bolded">./nli_model</span>.</p>
+            </article>
+
+            <article class="explain-card">
+                <h2>4. Greenwashing</h2>
+                <p>GreenCheck will then compare phrases used in the claim to common greenwashing (a marketing tactic
+                    making something appear more environmentally friendly than it actually is) claims.</p>
+            </article>
+
+            <article class="explain-card">
+                <h2>5. Verdict</h2>
+                <p>Green Check finally analyzes the percentages given by the NLI and assign one of four verdicts: <span
+                        class="bolded">Supported by Evidence</span>, <span class="bolded">Contradicted /
+                        Misleading</span>, <span class="bolded">Greenwashing /
+                        Exaggerated</span>, <span class="bolded">Needs Context / Unverified</span>, or <span
+                        class="bolded">Needs More Evidence</span>.</p>
+            </article>
+        </section>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GreenCheck — Sustainability Claim Verifier</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar" aria-label="Primary navigation">
+        <div class="nav-inner">
+            <a href="{{ url_for('index') }}" class="nav-brand">
+                <span class="accented">Green</span><span class="accented_2">Check</span>
+            </a>
+            <div class="nav-links">
+                <a href="{{ url_for('index') }}" class="nav-link active" aria-current="page">Verifier</a>
+                <a href="{{ url_for('how_it_works') }}" class="nav-link">How It Works</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="header">
+            <h1><span class="accented">Green</span><span class="accented_2">Check</span></h1>
+            <p class="subtitle"><span class="bolded">Local NLI</span> + <span class="bolded">Live Search Evidence</span>
+                check for sustainability and greenwashing claims.</p>
+        </header>
+
+        <section class="presets" aria-label="Sample claims">
+            <button type="button" class="preset-btn"
+                data-claim="Oakville Transit added electric buses to reduce emissions.">
+                Oakville Transit Buses
+            </button>
+            <button type="button" class="preset-btn" data-claim="Protected bike lanes always destroy local businesses.">
+                Bike Lanes
+            </button>
+            <button type="button" class="preset-btn"
+                data-claim="United Nations unveils a new green protocol, “save our planet together” to reverse climate change forever, carbon-negative the planet and bring and end to pollution permanently.">
+                NOT Greenwashing
+            </button>
+            <button type="button" class="preset-btn"
+                data-claim="Zyxqwp quantum solar bricks end all carbon emissions tomorrow.">
+                The Future is Here
+            </button>
+            <button type="button" class="preset-btn"
+                data-claim="Protected bike lanes can improve safety without hurting neighborhood retail">
+                Nuance
+            </button>
+        </section>
+
+        <form id="verify-form" class="verify-form">
+            <label for="claim-input" class="sr-only">Sustainability claim</label>
+            <input id="claim-input" type="text" placeholder="Enter a sustainability or greenwashing claim..."
+                autocomplete="off" required />
+            <button id="submit-btn" type="submit">Check Claim</button>
+        </form>
+
+        <p id="status-msg" class="status-msg" role="status" aria-live="polite">
+            <span id="status-spinner" class="spinner hidden" aria-hidden="true"></span>
+            <span id="status-text"></span>
+        </p>
+
+        <section id="result-card" class="result-card hidden" aria-live="polite">
+            <div id="skeleton-view" class="skeleton-view hidden" aria-hidden="true">
+                <div class="skeleton-line skeleton-badge"></div>
+                <div class="skeleton-line skeleton-title"></div>
+                <div class="skeleton-line skeleton-bar"></div>
+                <div class="skeleton-line skeleton-bar"></div>
+                <div class="skeleton-line skeleton-bar"></div>
+            </div>
+
+            <div id="result-content">
+                <div class="verdict-row">
+                    <span id="verdict-badge" class="verdict-badge"></span>
+                    <div class="verdict-meta">
+                        <span id="confidence-text" class="confidence-text"></span>
+                        <button id="copy-verdict-btn" type="button" class="copy-btn">Copy Verdict</button>
+                    </div>
+                </div>
+
+                <h2 id="result-claim" class="result-claim"></h2>
+
+                <div id="breakdown-list" class="breakdown-list"></div>
+
+                <div class="sources-block">
+                    <h3>Sources</h3>
+                    <ul id="sources-list" class="sources-list"></ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</body>
+
+</html>
