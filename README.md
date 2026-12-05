@@ -1,3 +1,5 @@
+# GreenCheck
+
 GreenCheck is a full-stack Flask web application that verifies sustainability and greenwashing claims using live search evidence and a local Natural Language Inference (NLI) model.
 
 ## Inspiration
